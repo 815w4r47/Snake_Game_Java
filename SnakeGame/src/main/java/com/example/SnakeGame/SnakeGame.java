@@ -9,13 +9,12 @@ public class SnakeGame extends JFrame{
 		add(new Board());
 		pack();
 		setLocationRelativeTo(null);
-		setSize(300, 300);
-		setVisible(true);
+		setResizable(false);
 	}
 	
     public static void main( String[] args )
     {
-        new SnakeGame();
+        new SnakeGame().setVisible(true);;
         System.out.print("Snake Game");
     }
 
